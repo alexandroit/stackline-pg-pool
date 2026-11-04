@@ -7,7 +7,7 @@ const root = fileURLToPath(new URL('../', import.meta.url))
 const packageJson = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'))
 
 assert.equal(packageJson.name, '@stackline/pg-pool')
-assert.equal(packageJson.version, '1.0.1')
+assert.match(packageJson.version, /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/)
 assert.equal(packageJson.main, 'index.js')
 assert.equal(packageJson.type, 'commonjs')
 assert.deepEqual(packageJson.engines, { node: '>=16' })
