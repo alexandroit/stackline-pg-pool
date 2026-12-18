@@ -10,9 +10,16 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/pg-pool/)** | **[npm](https://www.npmjs.com/package/@stackline/pg-pool)** | **[Issues](https://github.com/alexandroit/stackline-pg-pool/issues)** | **[Repository](https://github.com/alexandroit/stackline-pg-pool)**
 
-**Current package version:** `1.0.3`
+**Current package version:** `1.0.4`
 
 ---
+
+## What's new in 1.0.4
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities.
 
 ## Why this package?
 
@@ -32,7 +39,7 @@ project. It is not affiliated with or endorsed by the upstream maintainers.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/pg-pool@1.0.3` |
+| Package | `@stackline/pg-pool@1.0.4` |
 | Node.js runtime | `>=16` |
 | CommonJS / primary entry | `index.js` |
 
